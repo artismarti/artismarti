@@ -25,6 +25,7 @@ I believe that a successful team is one with a culture of _empathy_, _continuous
 
 ### Book(s) I'm Reading 📖
 <!-- GOODREADS-LIST:START -->
+- [The River Has Roots](https://www.goodreads.com/book/show/211004176-the-river-has-roots) by Amal El-Mohtar
 - [Orbital](https://www.goodreads.com/book/show/123136728-orbital) by Samantha Harvey
 <!-- GOODREADS-LIST:END -->
 
