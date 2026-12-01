@@ -25,8 +25,8 @@ I believe that a successful team is one with a culture of _empathy_, _continuous
 
 ### Book(s) I'm Reading 📖
 <!-- GOODREADS-LIST:START -->
+- [Like a House on Fire](https://www.goodreads.com/book/show/58505133-like-a-house-on-fire) by Lauren McBrayer
 - [Exit Party](https://www.goodreads.com/book/show/245325201-exit-party) by Emily St. John Mandel
-- [The River Has Roots](https://www.goodreads.com/book/show/211004176-the-river-has-roots) by Amal El-Mohtar
 <!-- GOODREADS-LIST:END -->
 
 ### Last Few Book(s) I've Read 📚
